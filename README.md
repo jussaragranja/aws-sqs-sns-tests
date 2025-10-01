@@ -9,4 +9,9 @@ Este repositório contém exemplos de testes automatizados para AWS SQS e SNS us
 2. Execute os testes:
     - pytest
 
-    
+## Author
+
+👤 **Jussara Granja**
+
+* Github: [@jussaragranja](https://github.com/jussaragranja)
+* LinkedIn: [@jussaragranja](https://linkedin.com/in/jussaragranja)
